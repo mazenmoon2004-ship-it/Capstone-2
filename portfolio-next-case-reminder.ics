@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InterviewPrep AI Portfolio//Next Case Reminder//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:interviewprep-ai-next-case-20260903@capstone-2
+DTSTAMP:20260827T000000Z
+DTSTART:20260903T090000
+SUMMARY:Add InterviewPrep AI case study
+DESCRIPTION:Add the InterviewPrep AI first-capstone case study to PORTFOLIO_SUBMISSION.md using the problem, what I did, what came of it structure.
+RRULE:FREQ=WEEKLY;BYDAY=TH
+END:VEVENT
+END:VCALENDAR
